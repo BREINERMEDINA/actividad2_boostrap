@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo1</title>
+    <link rel="stylesheet" href="/estilos/style.css">
+    <link rel="stylesheet" href="/estilos/css/bootstrap.min.css">
+    <style>
+        .imglite{
+            border-radius: 6px;
+            color: white;
+            padding: 6px;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .fondo {
+            border: 2px solid black;
+            background-color: salmon;
+            padding: 30px;
+        }
+        .caja{
+            background-color: lightcyan;
+            border: 2px solid black;
+            padding: 30px;
+        }
+        .caja01{
+            background-color: lightgreen;
+            border: 2px solid black;
+            padding: 30px;
+        }
+        .img01{
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuf4OeKMp0-2jzyXL-0IlE2Y0VaPBQMrDztw&s);
+        }
+         .img02{
+            background-image: url(https://hips.hearstapps.com/hmg-prod/images/the-fast-and-the-furious-toyota-supra-subasta-1624180933.jpg?crop=1.00xw:0.892xh;0,0.0372xh&resize=640:*);
+        }
+         .img03{
+            background-image: url(https://cdn.autoproyecto.com/wp-content/uploads/2024/11/destacada-1.jpg);
+        }
+    </style>
+</head>
+<body>
+    <div class="fondo container-xxl"></div>
+    <br>    
+    <div class="row">
+        <div class="col-5 fondo">Dato1</div>
+        <div class="col-3 fondo">Dato2</div>
+        <div class="col-2 fondo">Dato3</div>
+    </div>
+    <br>
+     <div class="container-xxl">
+        <div class="row">
+           <div class="col-5 fondo">Dato1</div>
+           <div class="col-3 fondo">Dato2</div>
+           <div class="col-2 fondo">Dato3</div>
+           <div class="col-2 fondo">Dato4</div>
+        </div>
+    </div>
+    <br>
+    <div class="container-xxl">
+        <div class="row">
+           <div class="col-md fondo">Dato1</div>
+           <div class="col-md fondo">Dato2</div>
+           <div class="col-md fondo">Dato3</div>
+           <div class="col-md fondo">Dato4</div>
+        </div>
+    </div>
+    <br>
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-md-4">
+                <div class="p-3 text-center rounded caja">
+                    <p>VENTA de equipos</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 text-center rounded caja01">
+                    <p>Material Equipos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container-xxl text-center"><h2>Contenedor de imagenes</h2></div>
+    <div  class="row">
+        <div class="col-12 col-md-4">
+            <div class="img01 imglite">
+                <div class="p-5 text-center">
+                    <p>Carro</p>
+                    <p>Venta de Carro - SENA</p>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-4">
+            <div class="img02 imglite">
+                <div class="p-5 text-center">
+                    <p>Carro</p>
+                    <p>Venta de Carro - SENA</p>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-4">
+            <div class="img03 imglite">
+                <div class="p-5 text-center">
+                    <p>Carro</p>
+                    <p>Venta de Carro - SENA</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/estilos/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 
